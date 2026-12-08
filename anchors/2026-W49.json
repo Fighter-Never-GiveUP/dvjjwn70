@@ -1,0 +1,13 @@
+{
+  "anchor_date": "2026-12-01T11:13:19Z",
+  "chain_state": {
+    "chain_hash_sha256": "4f3d1e14a8ff681b4120d351e407c328b9b72bf33b0b24f83c3f7e1613944913",
+    "last_index": 22,
+    "last_signature": "8RW/cqyjRyqDzBjsNkbT9NbpFdudtbUvg2ukGUPe/d0="
+  },
+  "ed25519_pubkey_fingerprint": "SHA256:v+d/tGMGaDiPYI/Vh1Mr7wGjYbvfT0YouH5Kse49Vbw",
+  "iso_week": "2026-W49",
+  "namespace": "anchor-8b872abf-v1",
+  "signature": "Ro3ud5pL2W9GBeXx9C32hQQv37zbLhYLAIJuSi0ROoX8upIr1ygFQTH61ZIs8jIaUbWexYGiXTaSZxKrcqC4AA==",
+  "version": 1
+}
